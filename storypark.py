@@ -51,8 +51,8 @@ USER_AGENT = (
 )
 
 # Output folders (portable)
-DATA_DIR = Path("data1")
-DOWNLOAD_ROOT = Path("downloads1")
+DATA_DIR = Path("data")
+DOWNLOAD_ROOT = Path("downloads")
 
 # Story text saving
 SAVE_STORY_TEXT = True   # story.md
